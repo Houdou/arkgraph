@@ -8524,5 +8524,33 @@
       "enabled": true,
       "name": "来自昨天"
     }
+  },
+  "uniequip_003_lemuen": {
+    "char_id": "char_4193_lemuen",
+    "zh_CN": {
+      "enabled": true,
+      "name": "胜算"
+    }
+  },
+  "uniequip_003_thorn2": {
+    "char_id": "char_1039_thorn2",
+    "zh_CN": {
+      "enabled": true,
+      "name": "“边界感”"
+    }
+  },
+  "uniequip_002_morphs": {
+    "char_id": "char_4152_morphs",
+    "zh_CN": {
+      "enabled": true,
+      "name": "低语时光"
+    }
+  },
+  "uniequip_002_renatu": {
+    "char_id": "char_4241_renatu",
+    "zh_CN": {
+      "enabled": true,
+      "name": "“全新开放”"
+    }
   }
 }
