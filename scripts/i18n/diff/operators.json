@@ -19025,6 +19025,23 @@
     "code": null,
     "code_name": "Record Keeper"
   },
+  "char_4241_renatu": {
+    "zh_CN": {
+      "enabled": true,
+      "name": "初旬",
+      "skills": [
+        "无接触救助",
+        "标志重捕法"
+      ],
+      "alias": [
+        "chu xun",
+        "chuxun"
+      ],
+      "appellation": "Renature"
+    },
+    "code": null,
+    "code_name": "Renature"
+  },
   "char_4224_turdus": {
     "zh_CN": {
       "enabled": true,
@@ -19143,6 +19160,23 @@
     },
     "code": null,
     "code_name": "Snow Hunter"
+  },
+  "char_4240_roland": {
+    "zh_CN": {
+      "enabled": true,
+      "name": "罗兰",
+      "skills": [
+        "循心之所向",
+        "行无涯之路"
+      ],
+      "alias": [
+        "luo lan",
+        "luolan"
+      ],
+      "appellation": "Roland"
+    },
+    "code": null,
+    "code_name": "Roland"
   },
   "char_393_toledo": {
     "zh_CN": {
@@ -19440,6 +19474,24 @@
     },
     "code": null,
     "code_name": "Mantra"
+  },
+  "char_4152_morphs": {
+    "zh_CN": {
+      "enabled": true,
+      "name": "莫菲丝",
+      "skills": [
+        "群星高高挂",
+        "闹钟静悄悄",
+        "美梦无尽时"
+      ],
+      "alias": [
+        "mo fei si",
+        "mofeisi"
+      ],
+      "appellation": "Morpheus"
+    },
+    "code": null,
+    "code_name": "Morpheus"
   },
   "char_1047_halo2": {
     "zh_CN": {

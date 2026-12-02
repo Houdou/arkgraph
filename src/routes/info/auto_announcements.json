@@ -3,6 +3,18 @@
     "server": [
       "zh_CN"
     ],
+    "date": "2026-12-02",
+    "type": "new_operators",
+    "new_operators": [
+      "char_4152_morphs",
+      "char_4241_renatu",
+      "char_4240_roland"
+    ]
+  },
+  {
+    "server": [
+      "zh_CN"
+    ],
     "date": "2026-11-09",
     "type": "new_operators",
     "new_operators": [
@@ -107,18 +119,6 @@
       "char_1052_kalts2",
       "char_4225_tanya",
       "char_4227_gallus"
-    ]
-  },
-  {
-    "server": [
-      "zh_CN"
-    ],
-    "date": "2026-04-07",
-    "type": "new_operators",
-    "new_operators": [
-      "char_1051_headb2",
-      "char_4224_turdus",
-      "char_4223_botany"
     ]
   }
 ]
